@@ -1,0 +1,101 @@
+ <!-- Definición general -->
+  <article class="card" aria-labelledby="definicion-titulo">
+    <h2 id="definicion-titulo" style="font-weight:600;">
+      <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+        <path d="M3 11l9-9 9 9-9 9-9-9z"/>
+        <path d="M9 22V9h6v13"/>
+      </svg>
+      Construcción de Software
+    </h2>
+    <p>La construcción de software es la fase del ciclo de vida donde el diseño se transforma en un producto ejecutable, abarcando diversas actividades y principios para asegurar la calidad y el cumplimiento de los requisitos.</p>
+    <p>Es una área de conocimiento dentro de la ingeniería del software (SWEBOK) que incluye principios fundamentales, construcción y consideraciones prácticas.</p>
+  </article>
+
+  <!-- Actividades clave: Codificación, Pruebas, Configuración -->
+  <article class="card" aria-labelledby="actividades-titulo">
+    <h2 id="actividades-titulo" style="font-weight:600;">
+      <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+        <path d="M3 7h18M3 12h18M3 17h18"/>
+      </svg>
+      Actividades y Principios Clave
+    </h2>
+    <ul>
+      <li><strong>Codificación:</strong> Implementación de un lenguaje para crear las funciones definidas en análisis y diseño.</li>
+      <li><strong>Pruebas:</strong> Verificación de que la codificación cumple las especificaciones; detectar errores tempranamente. Un buen caso de prueba revela errores potenciales.</li>
+      <li><strong>Gestión de la Configuración:</strong> Procedimientos para control de cambios, integridad del sistema y actualización continua.</li>
+      <li><strong>Fundamentos de la construcción:</strong> Minimizar complejidad, anticipar cambios, construir para verificar y aplicar estándares. Gestión de construcción (modelos, plan y métricas), diseño, lenguajes, codificación, pruebas, reutilización y calidad, con énfasis en la integración.</li>
+      <li><strong>Propósito general:</strong> Realización sistemática de un problema real, abarcando análisis, diseño, codificación, pruebas y gestión de cambios para entregar software de calidad que cumpla requisitos.</li>
+    </ul>
+  </article>
+
+  <!-- Detalle: Pruebas -->
+  <article class="card" aria-labelledby="pruebas-titulo">
+    <h2 id="pruebas-titulo" style="font-weight:600;">
+      <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+        <path d="M9 12h6"/><path d="M5 12h.01"/><path d="M3 4h18v16H3z"/>
+      </svg>
+      Pruebas
+    </h2>
+    <p>Las pruebas son fundamentales para garantizar que los requisitos descritos en la codificación se implementen conforme a las especificaciones, con énfasis en detectar errores lo antes posible.</p>
+  </article>
+
+  <!-- Detalle: Gestión de la Configuración -->
+  <article class="card" aria-labelledby="configuracion-titulo">
+    <h2 id="configuracion-titulo" style="font-weight:600;">
+      <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+        <path d="M12 8V4l8 4-8 4-8-4 8-4z"/><path d="M4 12l8 4 8-4"/>
+      </svg>
+      Gestión de la Configuración
+    </h2>
+    <p>Procedimientos correctivos y actualizaciones continuas del software. Identificación, valoración, medida, gestión, cambios y mejora de los procesos de ingeniería del software, con control documentado de cambios para mantener la integridad del sistema.</p>
+  </article>
+
+  <!-- Detalle: Fundamentos y Consideraciones -->
+  <article class="card" aria-labelledby="fundamentos-titulo">
+    <h2 id="fundamentos-titulo" style="font-weight:600;">
+      <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+        <path d="M12 3l3 6 6 .5-4.5 4.5 1.5 6-6-3-6 3 1.5-6L3 9.5 9 9l3-6z"/>
+      </svg>
+      Fundamentos de la Construcción de Software
+    </h2>
+    <ul>
+      <li>Minimizar la complejidad</li>
+      <li>Anticipar cambios</li>
+      <li>Construir para verificar</li>
+      <li>Aplicar estándares de construcción</li>
+      <li>Gestión de la construcción (modelos, plan y métricas)</li>
+      <li>Consideraciones prácticas: diseño, lenguajes, codificación, pruebas, reutilización, calidad e integración</li>
+    </ul>
+  </article>
+
+  <!-- Propósito general -->
+  <article class="card" aria-labelledby="proposito-titulo">
+    <h2 id="proposito-titulo" style="font-weight:600;">
+      <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+        <path d="M12 2l3 6 6 1-4.5 4.5L17 22l-5-3-5 3 1-8.5L2 9l6-1 4-6z"/>
+      </svg>
+      Propósito general del desarrollo de software
+    </h2>
+    <p>Realización sistemática de un problema del mundo real, enfocándose en análisis, diseño, codificación, pruebas y gestión de cambios para generar productos de software de calidad que cumplan con los requisitos especificados.</p>
+  </article>
+
+  <!-- Referencias -->
+  <article class="card references" aria-labelledby="referencias-titulo">
+    <h2 id="referencias-titulo" style="font-weight:600;">
+      <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+        <path d="M4 4h16v16H4z"/><path d="M9 9h6v6H9z"/>
+      </svg>
+      Referencias
+    </h2>
+    <ul style="margin-left:0;">
+      <li>Corporación Universitaria Remington. (2016). Ingeniería de Software III. UNIREMINGTON®.</li>
+      <li>Departamento de Organización Industrial y Gestión de Empresas, Escuela Superior de Ingenieros de la Universidad de Sevilla. (n.d.). 2. DIRECTRICES PARA LA GESTIÓN DE PROYECTOS. Universidad de Sevilla.</li>
+      <li>Fiscalía General de la Nación. (n.d.). MANUAL DE IMPLEMENTACIÓN DEL SISTEMA DE GESTIÓN DE SEGURIDAD DE LA INFORMACIÓN Y SEGURIDAD DIGITAL – SGSISD FISCALÍA GENE.</li>
+      <li>Pontificia Universidad Javeriana. (n.d.). Pontificia Universidad Javeriana Facultad de ingeniería: Ingeniería de sistemas Planeación de Proyecto Final Plan de proyecto.</li>
+      <li>Universidad Manuela Beltrán. (2023). PROYECTO EDUCATIVO DEL PROGRAMA – PEP 2023. Universidad Manuela Beltrán.</li>
+      <li>Wikipedia. (n.d.). Ingeniería de software. Recuperado el [Fecha de recuperación, p.ej., 23 de mayo de 2024], de https://es.wikipedia.org/wiki/Ingenier%C3%ADa_de_software</li>
+      <li>Wikipedia. (n.d.). Proceso para el desarrollo de software. Recuperado el [Fecha de recuperación, p.ej., 23 de mayo de 2024], de https://es.wikipedia.org/wiki/Proceso_para_el_desarrollo_de_software</li>
+    </ul>
+  </article>
+
+</section>
